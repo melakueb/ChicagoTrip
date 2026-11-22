@@ -389,7 +389,7 @@ export const baseState: State = {
   ),
   trip: {
     id: 'chicago-2027',
-    name: 'Chicago Companion',
+    name: 'Shawty and Sweet Cheeks Take Chicago',
     destination: 'Chicago, Illinois',
     start: '2027-01-01',
     end: '2027-01-04',

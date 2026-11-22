@@ -536,8 +536,8 @@ export default function Companion() {
               <Compass size={22} />
             </span>
             <span>
-              Chicago<span className="brand-secondary"> Companion</span>
-              <small>YOUR PERSONAL TRIP PLANNER</small>
+              Shawty<span className="brand-secondary"> & Sweet Cheeks</span>
+              <small>TAKE CHICAGO</small>
             </span>
           </button>
           <div className="top-actions">
@@ -562,7 +562,7 @@ export default function Companion() {
                 <span className="hero-label">
                   <MapPin size={13} /> CHICAGO, ILLINOIS
                 </span>
-                <h1>Chicago Getaway</h1>
+                <h1>Shawty and Sweet Cheeks Take Chicago</h1>
                 <p>
                   January 1–4, 2027 <b>·</b> Cincinnati <span>→</span> Chicago
                 </p>

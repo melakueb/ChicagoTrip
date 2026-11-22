@@ -1,12 +1,12 @@
 {
   "id": "/",
-  "name": "Chicago Companion",
-  "short_name": "Chicago",
+  "name": "Shawty and Sweet Cheeks Take Chicago",
+  "short_name": "Shawty & Sweet Cheeks",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#f7f8fc",
-  "theme_color": "#f7f8fc",
+  "background_color": "#fff8f1",
+  "theme_color": "#fff8f1",
   "icons": [
     {
       "src": "/icon-192.png",

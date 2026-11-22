@@ -5,7 +5,7 @@ test('mobile agenda edits, undo, favorites, and persistence', async ({
 }) => {
   await page.goto('/')
   await expect(
-    page.getByRole('heading', { name: 'Chicago Getaway' }),
+    page.getByRole('heading', { name: 'Shawty and Sweet Cheeks Take Chicago' }),
   ).toBeVisible()
   await page.getByRole('button', { name: 'Unstar Millennium Park' }).click()
   await page.getByRole('button', { name: 'Add stop', exact: true }).click()
@@ -77,7 +77,7 @@ test('offline reload, map synchronization and location denial', async ({
   await context.setOffline(true)
   await page.reload()
   await expect(
-    page.getByRole('heading', { name: 'Chicago Getaway' }),
+    page.getByRole('heading', { name: 'Shawty and Sweet Cheeks Take Chicago' }),
   ).toBeVisible()
   await expect(page.getByText('Skipped', { exact: true })).toBeVisible()
 })

@@ -8,8 +8,8 @@
     BlinkMacSystemFont,
     'Segoe UI',
     sans-serif;
-  color: #182237;
-  background: #f7f8fc;
+  color: #4a1f29;
+  background: #fff8f1;
   font-size: 14px;
 }
 * {
@@ -37,7 +37,7 @@ a:focus-visible,
 input:focus-visible,
 select:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid #7774fb;
+  outline: 2px solid #d84f70;
   outline-offset: 3px;
 }
 svg {
@@ -61,28 +61,28 @@ small {
   display: block;
 }
 .site {
-  --canvas: #f7f8fc;
-  --surface: #fff;
-  --ink: #182237;
-  --muted: #606b80;
-  --border: #e5e8f0;
-  --accent: #5149d8;
-  --soft: #eeedff;
-  --soft2: #edf4ff;
-  --shadow: 0 2px 5px #151f3d08;
+  --canvas: #fff8f1;
+  --surface: #fffdf9;
+  --ink: #4a1f29;
+  --muted: #805f65;
+  --border: #ecd9da;
+  --accent: #b83250;
+  --soft: #fde7ec;
+  --soft2: #fff0df;
+  --shadow: 0 2px 5px #6f2d3b12;
   background: var(--canvas);
   color: var(--ink);
   min-height: 100dvh;
 }
 .site.dark {
-  --canvas: #141725;
-  --surface: #1e2334;
-  --ink: #f3f4ff;
-  --muted: #aab3c9;
-  --border: #363c52;
-  --accent: #aaa6ff;
-  --soft: #302b56;
-  --soft2: #27354f;
+  --canvas: #24151a;
+  --surface: #351d24;
+  --ink: #fff7f1;
+  --muted: #d8bfc3;
+  --border: #5a3540;
+  --accent: #ff9bb1;
+  --soft: #512839;
+  --soft2: #4a2d33;
   --shadow: none;
   color-scheme: dark;
 }
@@ -118,7 +118,7 @@ small {
   border-radius: 12px;
   display: grid;
   place-items: center;
-  background: #554bdd;
+  background: #c83d61;
   color: #fff;
 }
 .brand-secondary {
@@ -171,7 +171,7 @@ small {
   position: relative;
   border-radius: 18px;
   overflow: hidden;
-  background: #182339 url('/chicago.webp') center 47% / cover;
+  background: #6d2638 url('/chicago.webp') center 47% / cover;
   color: white;
   display: flex;
   align-items: flex-end;
@@ -185,8 +185,8 @@ small {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, #0a1129d9 0%, #0e173b48 62%),
-    linear-gradient(0deg, #0a112b75, transparent 75%);
+    linear-gradient(90deg, #63132bd9 0%, #8e3a5048 62%),
+    linear-gradient(0deg, #651a3475, transparent 75%);
   z-index: -1;
 }
 .hero-label,
@@ -229,14 +229,14 @@ small {
   gap: 9px;
   white-space: nowrap;
   background: white;
-  color: #25214b;
+  color: #65283a;
   padding: 11px 13px;
   border-radius: 10px;
   font-weight: 750;
   box-shadow: 0 4px 16px #09112444;
 }
 .next-button svg:first-child {
-  color: #5a4ce0;
+  color: #c83d61;
 }
 .day-selector {
   display: grid;
@@ -255,10 +255,10 @@ small {
   box-shadow: var(--shadow);
 }
 .day-selector button.selected {
-  color: #4b40d5;
+  color: #a52e49;
   background: var(--soft);
-  border-color: #7770eb;
-  box-shadow: inset 0 0 0 0.5px #7770eb;
+  border-color: #df7a91;
+  box-shadow: inset 0 0 0 0.5px #df7a91;
 }
 .dark .day-selector button.selected {
   color: var(--accent);
@@ -313,7 +313,7 @@ small {
   color: var(--accent);
 }
 .eyebrow span {
-  color: #9794bb;
+  color: #b98c95;
 }
 .day-heading h2 {
   font-size: 25px;
@@ -341,12 +341,12 @@ small {
 }
 .primary {
   color: white;
-  background: #5148dc;
-  border: 1px solid #5148dc;
-  box-shadow: 0 2px 3px #2f27af24;
+  background: #b83250;
+  border: 1px solid #b83250;
+  box-shadow: 0 2px 3px #7b1e3824;
 }
 .primary:hover {
-  background: #4036be;
+  background: #9e2944;
 }
 .secondary {
   border: 1px solid var(--border);
@@ -448,7 +448,7 @@ small {
 .line-dot i {
   height: 9px;
   width: 9px;
-  border: 2px solid #6860e8;
+  border: 2px solid #d84f70;
   border-radius: 50%;
   background: var(--surface);
 }
@@ -475,12 +475,12 @@ small {
   width: 43px;
 }
 .tone-1 {
-  background: var(--soft2);
-  color: #4677d1;
+  background: #fff0df;
+  color: #b83250;
 }
 .tone-2 {
-  background: #f7eefe;
-  color: #9257bd;
+  background: #fde7ec;
+  color: #9e2944;
 }
 .stop-body,
 .grow {
@@ -527,7 +527,7 @@ small {
   color: var(--muted);
 }
 .tags .must {
-  color: #5042ce;
+  color: #9e2944;
   background: var(--soft);
 }
 .dark .tags .must {
@@ -733,7 +733,7 @@ textarea {
 input[type='checkbox'] {
   width: 16px;
   min-height: 16px;
-  accent-color: #5148dc;
+  accent-color: #b83250;
 }
 textarea {
   resize: vertical;
@@ -797,7 +797,7 @@ textarea {
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
-  background: #23213d;
+  background: #4a1f29;
   color: #fff;
   border-radius: 10px;
   padding: 6px 9px 6px 13px;
@@ -824,7 +824,7 @@ dialog {
   box-shadow: 0 16px 64px #10173550;
 }
 dialog::backdrop {
-  background: #11172e8c;
+  background: #4a1f297f;
 }
 .dialog-body {
   position: relative;
@@ -1021,7 +1021,7 @@ dialog::backdrop {
   position: relative;
   width: 100%;
   height: 100%;
-  background-color: #e7edf4;
+  background-color: #f4dfdf;
   background-image:
     linear-gradient(
       26deg,
@@ -1059,15 +1059,15 @@ dialog::backdrop {
   box-shadow: 0 2px 5px #30344745;
 }
 .point-pin {
-  background: #1b5d87;
+  background: #b83250;
   pointer-events: none;
 }
 .local-caption {
   position: absolute;
   bottom: 8px;
   left: 8px;
-  background: #f8faff;
-  color: #303e55;
+  background: #fff8f1;
+  color: #4a1f29;
   border-radius: 5px;
   padding: 4px 7px;
   font-size: 11px;

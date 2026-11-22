@@ -1,4 +1,4 @@
-# Chicago Companion
+# Shawty and Sweet Cheeks Take Chicago
 
 A mobile-first planner for a Cincinnati-to-Chicago road trip, January 1–4, 2027. The editable itinerary starts in The Loop, then moves to the riverfront and Magnificent Mile, Chinatown, and Navy Pier. Itinerary times use America/Chicago. Driving plans identify the time zone at each end.
 
