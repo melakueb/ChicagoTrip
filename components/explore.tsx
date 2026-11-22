@@ -848,16 +848,13 @@ export function Discover(
           </select>
         </Field>
         <Field label="Walking limit">
-          <select
+          <input
+            type="number"
+            min="1"
+            step="1"
             value={walkLimit}
-            onChange={(e) => setWalkLimit(Number(e.target.value))}
-          >
-            {times.map((i) => (
-              <option key={i} value={i}>
-                {i} min
-              </option>
-            ))}
-          </select>
+            onChange={(e) => setWalkLimit(Number(e.target.value) || 0)}
+          />
         </Field>
         {mode === 'Current location' && !gps && (
           <button className="secondary" onClick={props.locate}>
@@ -1281,28 +1278,22 @@ export function TripPanel({
         </h2>
         <div className="form-grid">
           <Field label="Preferred walk">
-            <select
+            <input
+              type="number"
+              min="1"
+              step="1"
               value={trip.preferences.walking}
-              onChange={(e) => pref('walking', Number(e.target.value))}
-            >
-              {times.map((t) => (
-                <option value={t} key={t}>
-                  {t} min
-                </option>
-              ))}
-            </select>
+              onChange={(e) => pref('walking', Number(e.target.value) || 0)}
+            />
           </Field>
           <Field label="Maximum walk">
-            <select
+            <input
+              type="number"
+              min="1"
+              step="1"
               value={trip.preferences.maxWalking}
-              onChange={(e) => pref('maxWalking', Number(e.target.value))}
-            >
-              {times.map((t) => (
-                <option value={t} key={t}>
-                  {t} min
-                </option>
-              ))}
-            </select>
+              onChange={(e) => pref('maxWalking', Number(e.target.value) || 0)}
+            />
           </Field>
           <Field label="Travel preference">
             <select
