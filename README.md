@@ -1,6 +1,6 @@
 # Shawty and Sweet Cheeks Take Chicago
 
-A mobile-first planner for a Cincinnati-to-Chicago road trip, January 1–4, 2027. The editable itinerary starts in The Loop, then moves to the riverfront and Magnificent Mile, Chinatown, and Navy Pier. Itinerary times use America/Chicago. Driving plans identify the time zone at each end.
+A mobile-first planner for a Cincinnati-to-Chicago road trip, January 1–4, 2027. The editable itinerary covers Millennium Park and State Street, the Riverwalk and Magnificent Mile, Chinatown, and a final day in The Loop before heading home. Itinerary times use America/Chicago. Driving plans identify the time zone at each end.
 
 ## Run locally
 
@@ -11,7 +11,7 @@ npm ci
 npm run dev
 ```
 
-Open http://localhost:3000. The itinerary, saved places, local discovery, and hotel settings work without credentials. The four candidate hotels are planning options. The application starts with the hotel undecided.
+Open http://localhost:3000. The itinerary, saved places, local discovery, and hotel settings work without credentials. The four candidate hotels are planning options. The application starts with Central Loop Hotel selected.
 
 ## What works
 

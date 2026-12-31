@@ -60,7 +60,7 @@ test('route follows reorder and omits visited or skipped places', () => {
   const changed = reorder(state, '1', 0, 2)
   assert.deepEqual(
     remaining(changed.days[0], state.places).map((p) => p.id),
-    ['cultural', 'primark', 'millennium'],
+    ['primark', 'millennium-hall', 'millennium'],
   )
   const first = changed.days[0].entries[0]
   assert.deepEqual(
@@ -68,7 +68,7 @@ test('route follows reorder and omits visited or skipped places', () => {
       putEntry(changed, { ...first, status: 'Skipped' }, 0).days[0],
       state.places,
     ).map((p) => p.id),
-    ['primark', 'millennium'],
+    ['millennium-hall', 'millennium'],
   )
   assert.equal(bestIndex([state.places.square], state.places.chiu), 1)
 })
